@@ -1,0 +1,203 @@
+body {
+    background-color: #000;
+    font-family: "SN Pro", sans-serif;
+
+}
+
+.hero__container {
+    max-width: 1240px;
+    width: 100%;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+// .hero__text-block {}
+
+.hero__text {
+    color: rgba(228, 236, 255, 1);
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+    font-family: "SN Pro", sans-serif;
+    text-transform: uppercase;
+}
+
+.hero__title {
+    color: #fff;
+    font-style: Bold;
+    font-size: 72px;
+    text-align: center;
+    font-family: "SN Pro", sans-serif;
+}
+
+.hero__subtitle {
+    color: rgba(228, 236, 255, 1);
+    font-style: Regular;
+    font-size: 24px;
+    text-align: center;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    font-family: "SN Pro", sans-serif;
+}
+
+.hero__button-container {
+    padding-bottom: 166px;
+    display: flex;
+    justify-content: center;
+}
+
+.hero__button {
+    width: 207px;
+    height: 66px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10;
+    padding: 22px 40px 22px 40px;
+    box-sizing: border-box;
+    border-radius: 14px;
+    background: linear-gradient(90.00deg, rgba(22, 26, 49, 1) 3.395%, rgba(6, 9, 31, 1) 100%);
+    color: rgba(255, 255, 255, 1);
+    font-style: Medium;
+    font-size: 18px;
+    border: none;
+    align-items: center;
+    transition: 0.7s;
+    text-decoration: none;
+    font-family: "SN Pro", sans-serif;
+}
+
+.hero__button:hover {
+    transform: scale(1.08);
+    background-color: transparent;
+    color: linear-gradient(90.00deg, rgba(22, 26, 49, 1) 3.395%, rgba(6, 9, 31, 1) 100%);
+
+
+}
+
+.hero__arrow {
+    margin-left: 7px;
+}
+
+.hero__popover {
+    background-color: #000;
+    padding: 0 20px;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    position: fixed;
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+    z-index: 999;
+
+}
+
+.hero__popover:target {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.hero__popover-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .6);
+}
+
+.hero__popover-content {
+    max-width: 1100px;
+    margin: 80px auto;
+    padding: 40px;
+    background: #111;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    transform: translateY(-20px);
+    transition: .3s;
+}
+
+
+
+.hero__popover-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 30px;
+    color: #fff;
+    text-decoration: none;
+}
+
+// .popover__item {}
+
+ .popover__item-image {
+border-radius: 20px;
+ }
+
+.popover__item-title {
+    font-family: "SN Pro", sans-serif;
+}
+
+
+
+// .hero__popover-title {}
+
+// .hero__images {
+
+
+// }
+
+.hero__column--right {
+    display: flex;
+    padding-bottom: 39px;
+}
+
+.hero__column--left {
+    display: flex;
+}
+
+// .hero__column{
+// }
+// .hero__column{
+
+// }
+
+// .hero__img {}
+
+.hero__img--one {
+    border: none;
+}
+
+.hero__img-group {
+    padding-left: 30px;
+    border: none;
+
+    padding-right: 20px;
+}
+
+.hero__img--two {
+
+    border: none;
+    margin-bottom: 30px;
+}
+
+.hero__img--three {
+    border: none;
+}
+
+.hero__img--four {
+    margin-bottom: 30px;
+    border: none;
+    margin-right: 30px;
+}
+
+.hero__img--five {
+    border: none;
+}
+
+.hero__img--six {
+    border: none;
+}
+

@@ -1,0 +1,41 @@
+<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40.000000" height="40.000000" fill="none" customFrame="#000000">
+	<defs>
+		<g id="pixso_custom_effect_4">
+			<effect x="0.000000" y="0.000000" visibility="visible" fill="rgb(255,255,255)" fill-opacity="0.119999997" effectType="innerShadow" showShadowBehind="1" stdDeviation="8" radius="0.819999993" />
+		</g>
+		<filter id="filter_4" width="40.000000" height="40.000000" x="0.000000" y="0.000000" filterUnits="userSpaceOnUse" customEffect="url(#pixso_custom_effect_4)" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix" />
+			<feBlend result="shape" in="SourceGraphic" in2="BackgroundImageFix" mode="normal" />
+			<feColorMatrix result="hardAlpha" in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0 " />
+			<feOffset dx="-0.000000" dy="-0.000000" in="hardAlpha" />
+			<feMorphology radius="0.819999993" operator="erode" />
+			<feOffset dx="0.000000" dy="0.000000" />
+			<feGaussianBlur stdDeviation="2.66666675" />
+			<feComposite k2="-1" k3="1" in2="hardAlpha" operator="arithmetic" />
+			<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.12 0 " />
+			<feBlend result="effect_innerShadow_1" in2="shape" mode="normal" />
+		</filter>
+		<clipPath id="clipPath_14">
+			<rect width="40.000000" height="40.000000" x="0.000000" y="0.000000" rx="8.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<radialGradient id="paint_radial_4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-20,20,0,20,20)">
+			<stop stop-color="rgb(255,255,255)" offset="0" stop-opacity="0.0399999991" />
+			<stop stop-color="rgb(255,255,255)" offset="1" stop-opacity="0" />
+		</radialGradient>
+		<clipPath id="clipPath_15">
+			<rect width="18.000000" height="18.000000" x="11.000000" y="11.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="divsectioncmpwtcontainer" width="40.000000" height="40.000000" x="0.000000" y="0.000000" />
+	<g filter="url(#filter_4)">
+		<g id="Link" clip-path="url(#clipPath_14)" customFrame="url(#clipPath_14)">
+			<rect id="Link" width="40.000000" height="40.000000" x="0.000000" y="0.000000" rx="8.000000" fill="rgb(5,4,31)" fill-opacity="0.0799999982" />
+			<rect id="after" width="39.000000" height="39.000000" x="0.500000" y="0.500000" rx="7.500000" stroke="rgb(255,255,255)" stroke-opacity="0.0799999982" stroke-width="1.000000" />
+			<rect id="divsectionohoxf" width="40.000000" height="40.000000" x="0.000000" y="0.000000" fill="url(#paint_radial_4)" />
+			<g id="fi" clip-path="url(#clipPath_15)" customFrame="url(#clipPath_15)">
+				<rect id="fi" width="18.000000" height="18.000000" x="11.000000" y="11.000000" fill="rgb(255,255,255)" fill-opacity="0" />
+				<path id="Vector" d="M16.6253 25.8711L14.1643 25.8711L14.1643 17.9258L16.6253 17.9258L16.6253 25.8711ZM16.8708 15.3944C16.8708 14.5988 16.2254 13.9531 15.4302 13.9531C14.6321 13.9531 13.9883 14.5988 13.9883 15.3944C13.9883 16.1902 14.6321 16.8359 15.4302 16.8359C16.2254 16.8359 16.8708 16.1902 16.8708 15.3944ZM25.8359 21.4999C25.8359 19.3671 25.3854 17.7852 22.8938 17.7852C21.6966 17.7852 20.8929 18.3839 20.5648 19.0066L20.5625 19.0066L20.5625 17.9258L18.1719 17.9258L18.1719 25.8711L20.5625 25.8711L20.5625 21.9262C20.5625 20.8931 20.8255 19.8922 22.1061 19.8922C23.3692 19.8922 23.4102 21.0736 23.4102 21.9918L23.4102 25.8711L25.8359 25.8711L25.8359 21.4999ZM29 26.8906L29 13.1094C29 11.9462 28.0538 11 26.8906 11L13.1094 11C11.9462 11 11 11.9462 11 13.1094L11 26.8906C11 28.0538 11.9462 29 13.1094 29L26.8906 29C28.0538 29 29 28.0538 29 26.8906ZM26.8906 12.4062C27.2783 12.4062 27.5938 12.7217 27.5938 13.1094L27.5938 26.8906C27.5938 27.2783 27.2783 27.5938 26.8906 27.5938L13.1094 27.5938C12.7217 27.5938 12.4062 27.2783 12.4062 26.8906L12.4062 13.1094C12.4062 12.7217 12.7217 12.4062 13.1094 12.4062L26.8906 12.4062Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+			</g>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,193 @@
+.contact__container {
+  max-width: 1440px;
+  width: 100%;
+  padding: 0 0 px;
+  margin: 0 auto;
+  font-family: "SN Pro", sans-serif;
+  box-sizing: border-box;
+  display: flex;
+}
+
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* ===== COLORS ===== */
+$dark-bg: #0b0b0f;
+$light-bg: #f6f7fb;
+$neon: #6c63ff;
+$text-dark: #0a0a0a;
+$text-light: #ffffff;
+
+/* ===== THEME TOGGLE ===== */
+.theme-toggle {
+  display: none;
+}
+
+.theme-switch {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 10;
+
+  .sun {
+    display: none;
+  }
+}
+
+.theme-toggle:checked+.theme-switch {
+  .sun {
+    display: inline;
+  }
+
+  .moon {
+    display: none;
+  }
+}
+
+/* ===== PAGE ===== */
+body {
+  min-height: 100vh;
+  background: $dark-bg;
+  color: $text-light;
+  transition: 0.4s;
+}
+
+.theme-toggle:checked~.contact {
+  background: $light-bg;
+  color: $text-dark;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 40px;
+}
+
+.contact__card {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  padding: 50px;
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 60px rgba($neon, 0.25);
+}
+
+/* ===== LEFT ===== */
+.contact__title {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.contact__subtitle {
+  opacity: 0.7;
+  line-height: 1.6;
+}
+
+/* ===== FORM ===== */
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  transition: 0.3s;
+  border: 1px solid transparent;
+
+  &:focus-within {
+    border-color: $neon;
+    box-shadow: 0 0 12px rgba($neon, 0.6);
+  }
+
+  input,
+  textarea {
+    background: none;
+    border: none;
+    outline: none;
+    color: inherit;
+    width: 100%;
+    font-size: 14px;
+  }
+
+  textarea {
+    resize: none;
+    min-height: 90px;
+  }
+
+  &__icon {
+    font-size: 18px;
+    opacity: 0.7;
+  }
+}
+
+.contact__btn {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(135deg, $neon, lighten($neon, 15%));
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 360px;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba($neon, 0.5);
+  }
+}
+
+/* ===== LIGHT THEME ===== */
+.theme-toggle:checked~.contact {
+  .contact__card {
+    background: rgba(0, 0, 0, 0.05);
+    border-color: rgba(0, 0, 0, 0.1);
+  }
+
+  .field {
+    background: rgba(0, 0, 0, 0.06);
+  }
+}
+
+
+
+
+// .footer {}
+
+// .footer__end {}
+
+// .footer__copyright {}
+
+// .footer__socials {}
+
+// .footer__social-link {}
+
+// .footer__social-instagram {}
+
+// .footer__social-icon {}
+
+// .footer__social-twitter {}
+
+// .footer__social-whatsapp {}
+
+// .footer__social-discord {}

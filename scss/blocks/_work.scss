@@ -1,0 +1,62 @@
+.work-experience {
+    font-family: "SN Pro", sans-serif;
+
+}
+
+.work-experience__container {
+    max-width: 1280px;
+    width: 100%;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+.work-experience__title {
+    font-style: Bold;
+    font-size: 48px;
+    text-align: center;
+    color: #fff;
+    padding-top: 176px;
+    padding-bottom: 70px;
+    font-family: "SN Pro", sans-serif;
+}
+
+.work-experience__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.work-experience__item {
+    width: 600px;
+    height: 190px;
+    border-radius: 23px;
+    background: linear-gradient(150.75deg, rgba(4, 7, 29, 1) 17.521%, rgba(12, 14, 35, 1) 80.66%);
+    display: flex;
+    gap: 30px;
+    transition: 0.6s;
+}
+
+.work-experience__item:hover {
+    transform: scale(1.06);
+}
+
+.work-experience__img {
+    padding-top: 52px;
+    padding-left: 52px;
+}
+
+.work-experience__job-title {
+    color: rgba(255, 255, 255, 1);
+    font-style: Bold;
+    font-size: 26px;
+    padding-top: 52px;
+    margin: 0;
+     font-family: "SN Pro", sans-serif;
+}
+
+.work-experience__job-text {
+    color: rgba(190, 193, 221, 1);
+    font-style: Medium;
+    font-size: 16px;
+     font-family: "SN Pro", sans-serif;
+}

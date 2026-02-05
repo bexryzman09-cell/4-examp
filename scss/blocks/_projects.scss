@@ -1,0 +1,90 @@
+.projects {
+    font-family: "SN Pro", sans-serif;
+}
+
+.projects__container {
+    max-width: 1280px;
+    width: 100%;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+.projects__title {
+    color: #fff;
+    font-style: Bold;
+    font-size: 48px;
+    text-align: center;
+    padding-bottom: 48px;
+    padding-top: 153px;
+     font-family: "SN Pro", sans-serif;
+}
+
+.projects__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+     font-family: "SN Pro", sans-serif;
+}
+
+.projects__item {
+    list-style: none;
+    width: 600px;
+    height: 618px;
+    transition: 0.8s;
+     font-family: "SN Pro", sans-serif;
+    border-radius: 23px;
+    background: linear-gradient(150.75deg, rgba(4, 7, 29, 1) 7.176%, rgba(12, 14, 35, 1) 92.079%);
+}
+
+.projects__item:hover {
+    transform: scale(1.03);
+}
+
+.projects__tech {
+    padding-left: 24px;
+padding-top: 30px;
+}
+
+.projects__image {
+    padding-left: 24px;
+    padding-top: 36px;
+
+}
+
+
+.projects__item-title {
+    color: rgba(255, 255, 255, 1);
+    font-style: Bold;
+    font-size: 32px;
+    text-align: left;
+    padding-left: 24px;
+    padding-top: 70px;
+     font-family: "SN Pro", sans-serif;
+}
+
+.projects__item-text {
+    color: rgba(190, 193, 221, 1);
+    font-style: Regular;
+    font-size: 20px;
+    text-align: left;
+    padding-left: 24px; 
+     font-family: "SN Pro", sans-serif;
+}
+
+// .projects__tech-icon {}
+
+.projects__link {
+    color: rgba(203, 172, 249, 1);
+    font-style: Medium;
+    font-size: 20px;
+    text-decoration: none;
+    padding-left: 121px;
+    transition: 0.7s;
+    font-family: "SN Pro", sans-serif;
+}
+
+.projects__link:hover {
+    color: #fff;
+}
+
+// .projects__arrow {}

@@ -1,0 +1,190 @@
+.about {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #0d0d0d 0%, #111 100%);
+  color: #fff;
+  font-family: 'SN Pro', sans-serif;
+  overflow: hidden;
+
+  &__container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+  }
+
+  /* Текстовый блок */
+  &__text-block {
+    flex: 1 1 600px;
+  }
+
+  &__title {
+    font-size: 3.5rem;
+    margin-bottom: 30px;
+    color: #ff2e2e;
+     font-family: 'SN Pro', sans-serif;
+
+  }
+
+  &__paragraph {
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+     font-family: 'SN Pro', sans-serif; 
+  }
+
+  &__highlight {
+    font-weight: bold;
+    margin-top: 20px;
+     font-family: 'SN Pro', sans-serif;
+  }
+
+  &__highlight-text {
+    color: #ff2e2e;
+     font-family: 'SN Pro', sans-serif;
+  }
+
+  &__skills {
+    list-style: none;
+    margin: 20px 0;
+    padding-left: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  &__skill {
+     font-family: 'SN Pro', sans-serif;
+    background-color: #1a1a1a;
+    padding: 8px 15px;
+    border-radius: 10px;
+    color: #ff2e2e;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    &:hover {
+      background-color: #ff2e2e22;
+      box-shadow: 0 0 10px #ff2e2e55;
+    }
+  }
+
+  /* Блок с изображением */
+  &__image-block {
+    flex: 1 1 500px;
+    position: relative;
+    cursor: pointer;
+    text-align: center;
+
+    .about__mask-glow {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+       font-family: 'SN Pro', sans-serif;
+      height: 100%;
+      border-radius: 15px;
+      box-shadow: 0 0 40px #ff2e2e55, 0 0 80px #ff2e2e33 inset;
+      opacity: 0;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+      z-index: 1;
+    }
+
+    .about__image {
+      max-width: 100%;
+      height: auto;
+      border-radius: 15px;
+      box-shadow: 0 0 30px #ff2e2e88;
+      transition: all 0.5s ease;
+      transform: translateY(0);
+      position: relative;
+      z-index: 2;
+    }
+
+    &:hover .about__mask-glow {
+      opacity: 1;
+      transform: scale(1.05);
+    }
+
+    &:hover .about__image {
+      transform: translateY(-10px) scale(1.05) rotate(-1deg);
+      box-shadow: 0 0 60px #ff2e2ecc, 0 0 90px #ff2e2e66 inset;
+    }
+
+    &-caption {
+       font-family: 'SN Pro', sans-serif;
+      margin-top: 15px;
+      font-size: 1rem;
+      color: #ff2e2e88;
+    }
+  }
+
+  /* Дополнительный текст внизу */
+  &__extra-text {
+     font-family: 'SN Pro', sans-serif;
+    max-width: 1200px;
+    margin: 80px auto 0;
+    text-align: center;
+     font-family: 'SN Pro', sans-serif;
+  }
+
+  &__subtitle {
+     font-family: 'SN Pro', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+    color: #ff2e2e;
+  }
+
+  /* Анимация появления при загрузке */
+  &__text-block,
+  &__image,
+  &__extra-text {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s forwards;
+     font-family: 'SN Pro', sans-serif;
+  }
+
+  &__image {
+    animation-delay: 0.2s;
+  }
+
+  &__text-block {
+    animation-delay: 0.4s;
+     font-family: 'SN Pro', sans-serif;
+  }
+
+  &__extra-text {
+    animation-delay: 0.6s;
+
+  }
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Адаптив */
+  @media (max-width: 1200px) {
+    &__container {
+      flex-direction: column-reverse;
+      align-items: center;
+    }
+    &__text-block {
+      flex: 1 1 100%;
+      text-align: center;
+    }
+    &__image-block {
+      flex: 1 1 100%;
+    }
+    &__title {
+      font-size: 3rem;
+    }
+    &__subtitle {
+      font-size: 2rem;
+    }
+  }
+}

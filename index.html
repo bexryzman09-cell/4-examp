@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gravitas+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=SN+Pro:ital,wght@0,200..900;1,200..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__container">
+            <nav class="header__nav">
+                <a target="#" class="header__nav-link" href="http://127.0.0.1:5500/about.html">About</a>
+                <a class="header__nav-link header__nav-link--active" href="#projects">Project</a>
+                <a class="header__nav-link" href="#testimonials">Testimonials</a>
+                <a target="#" class="header__nav-link" href="http://127.0.0.1:5500/login.html">Contact</a>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero__container">
+                <div class="hero__text-block">
+                    <p class="hero__text">Dynamic Web Magic with Next.js</p>
+                    <h1 class="hero__title">Transforming Concepts into <br> Seamless User Experiences</h1>
+                    <p class="hero__subtitle">Hi! I’m Bexryz, a Next.js Developer based in Russia</p>
+                </div>
+
+
+                <div class="hero__button-container">
+                    <a href="#hero__popover" class="hero__button">
+                        See my work
+                        <img class="hero__arrow" height="13" width="15" src="/imgs/icont/arrow.svg" alt="arrow">
+                    </a>
+
+                    <div class="hero__popover" id="hero__popover">
+                        <a href="#" class="hero__popover-overlay"></a>
+
+                        <div class="hero__popover-content">
+                            <a href="#" class="hero__popover-close"><svg xmlns="http://www.w3.org/2000/svg" width="32"
+                                    height="32" viewBox="0 0 32 32">
+                                    <title>Close SVG Icon</title>
+                                    <path fill="currentColor"
+                                        d="M17.414 16L24 9.414L22.586 8L16 14.586L9.414 8L8 9.414L14.586 16L8 22.586L9.414 24L16 17.414L22.586 24L24 22.586z" />
+                                </svg></a>
+
+                            <div class="popover__item" data-type="spacex">
+                                <a target="#" href="http://127.0.0.1:54131/"> <img height="300px" width="300"
+                                        class="popover__item-image" src="/imgs/spacex.png"></a>
+                                <h1 class="popover__item-title">Spacex clone</h1>
+                            </div>
+
+                            <div class="popover__item" data-type="youtube">
+                                <a target="#" href=""><img height="300px" width="300" class="popover__item-image"
+                                        src="/imgs/youtube-logo.svg"></a>
+                                <h1 class="popover__item-title">Youtube clone</h1>
+                            </div>
+
+                            <div class="popover__item" data-type="store">
+                                <a target="#" href="http://127.0.0.1:58283/"><img height="300px" width="300"
+                                        class="popover__item-image" src="/imgs/stor.jpg"></a>
+                                <h1 class="popover__item-title">Store laptop</h1>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="hero__images">
+                    <div class="hero__column hero__column--right">
+                        <img class="hero__img hero__img--one" height="541" width="689" src="/imgs/boxhero.svg"
+                            alt="imghero">
+
+                        <div class="hero__img-group">
+                            <img class="hero__img hero__img--two" height="255" width="521" src="/imgs/box.svg"
+                                alt="imghero">
+                            <img class="hero__img hero__img--three" height="255" width="521" src="/imgs/box (1).svg"
+                                alt="imghero">
+                        </div>
+                    </div>
+                    <div class="hero__column hero__column--left">
+                        <div class="hero__img-grou">
+                            <img class="hero__img hero__img--four" height="180" width="351" src="/imgs/box (4).svg"
+                                alt="imghero">
+                            <img class="hero__img hero__img--five" height="180" width="351" src="/imgs/box (2).svg"
+                                alt="imghero">
+                        </div>
+
+                        <img class="hero__img hero__img--six" height="390" width="859" src="/imgs/box (3).svg"
+                            alt="imghero">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="projects__container">
+                <h1 class="projects__title">A small selection of recent projects</h1>
+                <ul class="projects__list">
+                    <li class="projects__item">
+                        <img class="projects__image" height="330" width="552" src="/imgs/card.svg" alt="card">
+                        <h3 class="projects__item-title">3D Solar System Planets to Explore</h3>
+                        <p class="projects__item-text">Explore the wonders of our solar system with this <br>
+                            captivating 3D simulation of the planets using Three.js.</p>
+
+                        <div class="projects__tech">
+                            <img class="projects__tech-icon " height="50" width="50" src="/imgs/icont/tech.small.svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech.svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (1).svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (2).svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (5).svg"
+                                alt="tech">
+
+                            <a target="#" class="projects__link" href="http://127.0.0.1:5501/index.html">Check Live Site
+                                <img class="projects__arrow" height="13" width="15" src="/imgs/icont/arrow.svg"
+                                    alt="arrow"></a>
+                        </div>
+
+
+                    </li>
+
+                    <li class="projects__item">
+                        <img class="projects__image" height="330" width="552" src="/imgs/cardone.svg" alt="card">
+                        <h3 class="projects__item-title">Yoom - Video Conferencing App</h3>
+                        <p class="projects__item-text">Simplify your video conferencing experience with Yoom. <br>
+                            Seamlessly connect with colleagues and friends.</p>
+
+                        <div class="projects__tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (3).svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech.svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (1).svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (6).svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (4).svg"
+                                alt="tech">
+
+                            <a target="#" class="projects__link" href="https://lp.yoom.fun/en">Check Live Site <img
+                                    class="projects__arrow" height="13" width="15" src="/imgs/icont/arrow.svg"
+                                    alt="arrow"></a>
+                        </div>
+                    </li>
+
+
+                    <li class="projects__item">
+                        <img class="projects__image" height="330" width="552" src="/imgs/cardtwo.svg" alt="card">
+                        <h3 class="projects__item-title">AI Image SaaS - Canva Application</h3>
+                        <p class="projects__item-text">A REAL Software-as-a-Service app with AI features and a <br>
+                            payments and credits system using the latest tech stack.</p>
+                        <div class="projects__tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech.small.svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech.svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (1).svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (2).svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (4).svg"
+                                alt="tech">
+
+                            <a target="#" class="projects__link"
+                                href="https://www.linkedin.com/pulse/ai-saas-product-development-comprehensive-guide-alexx-peter-pi5pc/">Check
+                                Live Site <img class="projects__arrow" height="13" width="15"
+                                    src="/imgs/icont/arrow.svg" alt="arrow"></a>
+                        </div>
+                    </li>
+
+                    <li class="projects__item">
+                        <img class="projects__image" height="330" width="552" src="/imgs/cardtrhee.svg" alt="card">
+                        <h3 class="projects__item-title">Animated Apple Iphone 3D Website</h3>
+                        <p class="projects__item-text">Recreated the Apple iPhone 15 Pro website, combining <br>А GSAP
+                            animations and Three.js 3D effects.</p>
+                        <div class="projects__tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (3).svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech.svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (1).svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (2).svg"
+                                alt="tech">
+                            <img class="projects__tech-icon" height="50" width="50" src="/imgs/icont/tech (7).svg"
+                                alt="tech">
+
+
+                            <a target="#" class="projects__link"
+                                href="https://medium.com/@prathameshkoshti/apple-styled-3d-device-animation-in-a-webpage-fb58c8342d2b">Check
+                                Live Site <img class="projects__arrow" height="13" width="15"
+                                    src="/imgs/icont/arrow.svg" alt="arrow"></a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials">
+            <div class="testimonials__container">
+                <h1 class="testimonials__title">Kind words from satisfied clients</h1>
+                <div class="testimonials__card">
+                    <p class="testimonials__text">
+                        Collaborating with John was an absolute pleasure. His professionalism, promptness, <br> and
+                        dedication to delivering exceptional results were evident throughout our project. <br> John's
+                        enthusiasm for every facet of development truly stands out. If you're seeking to <br> elevate
+                        your website and elevate your brand, John is the ideal partner.
+                    </p>
+                    <div class="testimonials__author">
+                        <img class="testimonials__author-img" height="50" width="50" src="/imgs/icont/man.kind.svg"
+                            alt="man">
+                        <span>
+                            <h6 class="testimonials__author-name">Michael Johnson</h6>
+                            <p class="testimonials__author-position">Director of AlphaStream Technologies</p>
+                        </span>
+                    </div>
+                </div>
+                <marquee behavior="" direction="">
+                    <div class="testimonials__logos">
+                        <a href="#" class="testimonials__logo-link">
+
+                            <img width="200" height="38" class="testimonials__logo" src="/imgs/icont/cld-main-logo.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="210" height="38" class="testimonials__logo" src="/imgs/icont/kind.two.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="173" height="35" class="testimonials__logo" src="/imgs/icont/kind.three.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="198" height="38" class="testimonials__logo" src="/imgs/icont/kind.four.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-lin">
+                            <img width="174" height="40" class="testimonials__logo" src="/imgs/icont/kind.five.svg"
+                                alt="logo">
+                            <a href="#" class="testimonials__logo-link">
+
+                                <img width="200" height="38" class="testimonials__logo"
+                                    src="/imgs/icont/cld-main-logo.svg" alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="210" height="38" class="testimonials__logo" src="/imgs/icont/kind.two.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="173" height="35" class="testimonials__logo" src="/imgs/icont/kind.three.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="198" height="38" class="testimonials__logo" src="/imgs/icont/kind.four.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-lin">
+                                <img width="174" height="40" class="testimonials__logo" src="/imgs/icont/kind.five.svg"
+                                    alt="logo">
+                            </a>
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+
+                            <img width="200" height="38" class="testimonials__logo" src="/imgs/icont/cld-main-logo.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="210" height="38" class="testimonials__logo" src="/imgs/icont/kind.two.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="173" height="35" class="testimonials__logo" src="/imgs/icont/kind.three.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="198" height="38" class="testimonials__logo" src="/imgs/icont/kind.four.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-lin">
+                            <img width="174" height="40" class="testimonials__logo" src="/imgs/icont/kind.five.svg"
+                                alt="logo">
+                            <a href="#" class="testimonials__logo-link">
+
+                                <img width="200" height="38" class="testimonials__logo"
+                                    src="/imgs/icont/cld-main-logo.svg" alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="210" height="38" class="testimonials__logo" src="/imgs/icont/kind.two.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="173" height="35" class="testimonials__logo" src="/imgs/icont/kind.three.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="198" height="38" class="testimonials__logo" src="/imgs/icont/kind.four.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-lin">
+                                <img width="174" height="40" class="testimonials__logo" src="/imgs/icont/kind.five.svg"
+                                    alt="logo">
+                            </a>
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+
+                            <img width="200" height="38" class="testimonials__logo" src="/imgs/icont/cld-main-logo.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="210" height="38" class="testimonials__logo" src="/imgs/icont/kind.two.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="173" height="35" class="testimonials__logo" src="/imgs/icont/kind.three.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="198" height="38" class="testimonials__logo" src="/imgs/icont/kind.four.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-lin">
+                            <img width="174" height="40" class="testimonials__logo" src="/imgs/icont/kind.five.svg"
+                                alt="logo">
+                            <a href="#" class="testimonials__logo-link">
+
+                                <img width="200" height="38" class="testimonials__logo"
+                                    src="/imgs/icont/cld-main-logo.svg" alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="210" height="38" class="testimonials__logo" src="/imgs/icont/kind.two.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="173" height="35" class="testimonials__logo" src="/imgs/icont/kind.three.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="198" height="38" class="testimonials__logo" src="/imgs/icont/kind.four.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-lin">
+                                <img width="174" height="40" class="testimonials__logo" src="/imgs/icont/kind.five.svg"
+                                    alt="logo">
+                            </a>
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+
+                            <img width="200" height="38" class="testimonials__logo" src="/imgs/icont/cld-main-logo.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="210" height="38" class="testimonials__logo" src="/imgs/icont/kind.two.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="173" height="35" class="testimonials__logo" src="/imgs/icont/kind.three.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="198" height="38" class="testimonials__logo" src="/imgs/icont/kind.four.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-lin">
+                            <img width="174" height="40" class="testimonials__logo" src="/imgs/icont/kind.five.svg"
+                                alt="logo">
+                            <a href="#" class="testimonials__logo-link">
+
+                                <img width="200" height="38" class="testimonials__logo"
+                                    src="/imgs/icont/cld-main-logo.svg" alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="210" height="38" class="testimonials__logo" src="/imgs/icont/kind.two.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="173" height="35" class="testimonials__logo" src="/imgs/icont/kind.three.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="198" height="38" class="testimonials__logo" src="/imgs/icont/kind.four.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-lin">
+                                <img width="174" height="40" class="testimonials__logo" src="/imgs/icont/kind.five.svg"
+                                    alt="logo">
+                            </a>
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+
+                            <img width="200" height="38" class="testimonials__logo" src="/imgs/icont/cld-main-logo.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="210" height="38" class="testimonials__logo" src="/imgs/icont/kind.two.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="173" height="35" class="testimonials__logo" src="/imgs/icont/kind.three.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="198" height="38" class="testimonials__logo" src="/imgs/icont/kind.four.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-lin">
+                            <img width="174" height="40" class="testimonials__logo" src="/imgs/icont/kind.five.svg"
+                                alt="logo">
+                            <a href="#" class="testimonials__logo-link">
+
+                                <img width="200" height="38" class="testimonials__logo"
+                                    src="/imgs/icont/cld-main-logo.svg" alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="210" height="38" class="testimonials__logo" src="/imgs/icont/kind.two.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="173" height="35" class="testimonials__logo" src="/imgs/icont/kind.three.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="198" height="38" class="testimonials__logo" src="/imgs/icont/kind.four.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-lin">
+                                <img width="174" height="40" class="testimonials__logo" src="/imgs/icont/kind.five.svg"
+                                    alt="logo">
+                            </a>
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+
+                            <img width="200" height="38" class="testimonials__logo" src="/imgs/icont/cld-main-logo.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="210" height="38" class="testimonials__logo" src="/imgs/icont/kind.two.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="173" height="35" class="testimonials__logo" src="/imgs/icont/kind.three.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-link">
+                            <img width="198" height="38" class="testimonials__logo" src="/imgs/icont/kind.four.svg"
+                                alt="logo">
+                        </a>
+                        <a href="#" class="testimonials__logo-lin">
+                            <img width="174" height="40" class="testimonials__logo" src="/imgs/icont/kind.five.svg"
+                                alt="logo">
+                            <a href="#" class="testimonials__logo-link">
+
+                                <img width="200" height="38" class="testimonials__logo"
+                                    src="/imgs/icont/cld-main-logo.svg" alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="210" height="38" class="testimonials__logo" src="/imgs/icont/kind.two.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="173" height="35" class="testimonials__logo" src="/imgs/icont/kind.three.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-link">
+                                <img width="198" height="38" class="testimonials__logo" src="/imgs/icont/kind.four.svg"
+                                    alt="logo">
+                            </a>
+                            <a href="#" class="testimonials__logo-lin">
+                                <img width="174" height="40" class="testimonials__logo" src="/imgs/icont/kind.five.svg"
+                                    alt="logo">
+                            </a>
+                        </a>
+                    </div>
+                </marquee>
+            </div>
+        </section>
+
+        <!-- Work Section -->
+        <section class="work-experience">
+            <div class="work-experience__container">
+                <h1 class="work-experience__title">My work experience</h1>
+                <ul class="work-experience__list">
+                    <li class="work-experience__item">
+                        <img class="work-experience__img" height="87" width="94" src="/imgs/icont/workone.svg"
+                            alt="man">
+                        <span>
+                            <h2 class="work-experience__job-title">Frontend Engineer Intern</h2>
+                            <p class="work-experience__job-text">Assisted in the development of a web-based <br>
+                                platform
+                                using React.js, enhancing interactivity.</p>
+                        </span>
+                    </li>
+                    <li class="work-experience__item">
+                        <img class="work-experience__img" height="96" width="98" src="/imgs/icont/worktwo.svg"
+                            alt="work">
+                        <span>
+                            <h2 class="work-experience__job-title">Mobile App Dev - JSM Tech</h2>
+                            <p class="work-experience__job-text">Designed and developed mobile app for both <br> iOS &
+                                Android platforms using React Native.</p>
+                        </span>
+                    </li>
+                    <li class="work-experience__item">
+                        <img class="work-experience__img" height="98" width="103" src="/imgs/icont/workthreee.svg"
+                            alt="lamp">
+                        <span>
+                            <h2 class="work-experience__job-title">Freelance App Dev Project</h2>
+                            <p class="work-experience__job-text">Led the dev of a mobile app for a client, from <br>
+                                initial
+                                concept to deployment on app stores.</p>
+                        </span>
+                    </li>
+                    <li class="work-experience__item">
+                        <img class="work-experience__img" height="87" width="122" src="/imgs/icont/workfour.svg"
+                            alt="man">
+                        <span>
+                            <h2 class="work-experience__job-title">Lead Frontend Developer</h2>
+                            <p class="work-experience__job-text">Developed and maintained user-facing <br> features
+                                using
+                                modern frontend technologies.</p>
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Approach Section -->
+        <section class="approach">
+            <div class="approach__container">
+                <h1 class="approach__title">My approach</h1>
+                <div class="approach__steps">
+                    <div class="approach__step">
+                        <h4 class="approach__step-subtitle">Development & Progress Update</h4>
+                        <p class="approach__step-text">Once we agree on the plan, I cue my lofi <br> playlist and dive
+                            into coding. From initial <br> sketches to polished code, I keep you <br> updated every step
+                            of the way.</p>
+
+                    </div>
+                    <div class="approach__step">
+
+                        <h4 class="approach__step-subtitle">Coding & Progress</h4>
+                        <p class="approach__step-text">With the plan locked in, I start coding. <br> I move from simple
+                            structures to refined <br> interfaces, making sure each part of the <br> website works
+                            smoothly and
+                            looks great.</p>
+
+
+                    </div>
+                    <div class="approach__step">
+                        <h4 class="approach__step-subtitle">Technologies & Development Skills</h4>
+                        <p class="approach__step-text">I work with modern front-end technologies such <br> as HTML, CSS,
+                            SCSS, and JavaScript to build <br> clean, responsive, and user-friendly websites. <br> I
+                            focus on
+                            creating structured layouts using <br> semantic HTML and scalable styles that are <br> easy
+                            to
+                            maintain and extend.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <h1 class="footer__title">Ready to take your digital <br> presence to the next level?</h1>
+            <p class="footer__text">Reach out to me today and let's discuss how I can help you achieve your goals.</p>
+            <a target="#" class="footer__link" href="http://127.0.0.1:5500/login.html">Contact Me Now <img
+                    class="footer__arrow" height="13" width="15" src="/imgs/icont/arrow.svg" alt="arrow"></a>
+            <div class="footer__end">
+                <p class="footer__copyright">Copyright ©2024 John Doe</p>
+                <div class="footer__socials">
+                    <a target="#" class="footer__social-insta" href="https://www.instagram.com/">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <title>Instagram-fill SVG Icon</title>
+                            <path fill="currentColor" fill-rule="evenodd"
+                                d="M7.465 1.066C8.638 1.012 9.012 1 12 1c2.988 0 3.362.013 4.534.066c1.172.053 1.972.24 2.672.511c.733.277 1.398.71 1.948 1.27c.56.549.992 1.213 1.268 1.947c.272.7.458 1.5.512 2.67C22.988 8.639 23 9.013 23 12c0 2.988-.013 3.362-.066 4.535c-.053 1.17-.24 1.97-.512 2.67a5.396 5.396 0 0 1-1.268 1.949c-.55.56-1.215.992-1.948 1.268c-.7.272-1.5.458-2.67.512c-1.174.054-1.548.066-4.536.066c-2.988 0-3.362-.013-4.535-.066c-1.17-.053-1.97-.24-2.67-.512a5.397 5.397 0 0 1-1.949-1.268a5.392 5.392 0 0 1-1.269-1.948c-.271-.7-.457-1.5-.511-2.67C1.012 15.361 1 14.987 1 12c0-2.988.013-3.362.066-4.534c.053-1.172.24-1.972.511-2.672a5.396 5.396 0 0 1 1.27-1.948a5.392 5.392 0 0 1 1.947-1.269c.7-.271 1.5-.457 2.67-.511m8.98 1.98c-1.16-.053-1.508-.064-4.445-.064c-2.937 0-3.285.011-4.445.064c-1.073.049-1.655.228-2.043.379c-.513.2-.88.437-1.265.822a3.412 3.412 0 0 0-.822 1.265c-.151.388-.33.97-.379 2.043c-.053 1.16-.064 1.508-.064 4.445c0 2.937.011 3.285.064 4.445c.049 1.073.228 1.655.379 2.043c.176.477.457.91.822 1.265c.355.365.788.646 1.265.822c.388.151.97.33 2.043.379c1.16.053 1.507.064 4.445.064c2.938 0 3.285-.011 4.445-.064c1.073-.049 1.655-.228 2.043-.379c.513-.2.88-.437 1.265-.822c.365-.355.646-.788.822-1.265c.151-.388.33-.97.379-2.043c.053-1.16.064-1.508.064-4.445c0-2.937-.011-3.285-.064-4.445c-.049-1.073-.228-1.655-.379-2.043c-.2-.513-.437-.88-.822-1.265a3.413 3.413 0 0 0-1.265-.822c-.388-.151-.97-.33-2.043-.379m-5.85 12.345a3.669 3.669 0 0 0 4-5.986a3.67 3.67 0 1 0-4 5.986M8.002 8.002a5.654 5.654 0 1 1 7.996 7.996a5.654 5.654 0 0 1-7.996-7.996m10.906-.814a1.337 1.337 0 1 0-1.89-1.89a1.337 1.337 0 0 0 1.89 1.89"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                    <a class="footer__socials-twitter" href=""><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                            height="24" viewBox="0 0 24 24">
+                            <title>Twitter-outline SVG Icon</title>
+                            <path fill="currentColor" fill-rule="evenodd"
+                                d="M15.022 3.343c.508-.087 1.077-.116 1.613-.025a4.85 4.85 0 0 1 2.54 1.273c.456.01.905-.08 1.302-.208a5.36 5.36 0 0 0 1.098-.501l.009-.006a.75.75 0 0 1 1.042 1.037c-.207.315-.496.877-.819 1.507l-.155.301c-.185.36-.375.724-.552 1.036c-.111.196-.23.395-.35.567v.274A12.34 12.34 0 0 1 8.287 21.03a12.32 12.32 0 0 1-6.694-1.97a.75.75 0 0 1 .5-1.375a7.471 7.471 0 0 0 4.033-.642a4.858 4.858 0 0 1-2.61-2.922a.75.75 0 0 1 .147-.722l.01-.01A4.848 4.848 0 0 1 2.05 9.793v-.052a.75.75 0 0 1 .553-.724A4.84 4.84 0 0 1 2.09 6.84a4.9 4.9 0 0 1 .65-2.442a.75.75 0 0 1 1.232-.1a10.89 10.89 0 0 0 7.006 3.93a4.85 4.85 0 0 1 2.562-4.406c.402-.214.934-.385 1.482-.479m-11.28 7.548a3.35 3.35 0 0 0 2.503 2.164a.75.75 0 0 1 .072 1.453c-.272.083-.551.14-.834.173a3.358 3.358 0 0 0 2.59 1.3a.75.75 0 0 1 .45 1.339a8.97 8.97 0 0 1-3.548 1.695a10.82 10.82 0 0 0 3.313.515h.009A10.838 10.838 0 0 0 19.25 8.607v-.535a.75.75 0 0 1 .186-.495c.07-.079.19-.261.36-.56c.16-.282.338-.622.523-.981l.033-.066a4.992 4.992 0 0 1-1.593.097a.75.75 0 0 1-.47-.237a3.35 3.35 0 0 0-1.904-1.032a3.42 3.42 0 0 0-1.11.025a3.605 3.605 0 0 0-1.028.323a3.35 3.35 0 0 0-1.678 3.74a.75.75 0 0 1-.767.925a12.39 12.39 0 0 1-8.149-3.627a3.41 3.41 0 0 0-.063.657v.002a3.34 3.34 0 0 0 1.486 2.785A.75.75 0 0 1 4.64 11a4.798 4.798 0 0 1-.897-.11"
+                                clip-rule="evenodd" />
+                        </svg></a>
+                    <a target="#" class="footer__socials__whatsapp"
+                        href="https://x.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJsYW5nIjoicnUifQ%3D%3D%22%7D "><svg
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <title>Whatsapp-fill SVG Icon</title>
+                            <g fill="none">
+                                <g clip-path="url(#akarIconsWhatsappFill0)">
+                                    <path fill="currentColor" fill-rule="evenodd"
+                                        d="M17.415 14.382c-.298-.149-1.759-.867-2.031-.967c-.272-.099-.47-.148-.669.15c-.198.297-.767.966-.94 1.164c-.174.199-.347.223-.644.075c-.297-.15-1.255-.463-2.39-1.475c-.883-.788-1.48-1.761-1.653-2.059c-.173-.297-.019-.458.13-.606c.134-.133.297-.347.446-.52c.149-.174.198-.298.297-.497c.1-.198.05-.371-.025-.52c-.074-.149-.668-1.612-.916-2.207c-.241-.579-.486-.5-.668-.51c-.174-.008-.372-.01-.57-.01c-.198 0-.52.074-.792.372c-.273.297-1.04 1.016-1.04 2.479c0 1.462 1.064 2.875 1.213 3.074c.149.198 2.095 3.2 5.076 4.487c.71.306 1.263.489 1.694.625c.712.227 1.36.195 1.872.118c.57-.085 1.758-.719 2.006-1.413c.247-.694.247-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.422 7.403h-.004a9.87 9.87 0 0 1-5.032-1.378l-.36-.214l-3.742.982l.999-3.648l-.235-.374a9.861 9.861 0 0 1-1.511-5.26c.002-5.45 4.436-9.884 9.889-9.884a9.81 9.81 0 0 1 6.988 2.899a9.825 9.825 0 0 1 2.892 6.992c-.002 5.45-4.436 9.885-9.884 9.885m8.412-18.297A11.815 11.815 0 0 0 11.992 0C5.438 0 .102 5.335.1 11.892a11.864 11.864 0 0 0 1.587 5.945L0 24l6.304-1.654a11.881 11.881 0 0 0 5.684 1.448h.005c6.554 0 11.89-5.335 11.892-11.893a11.821 11.821 0 0 0-3.48-8.413"
+                                        clip-rule="evenodd" />
+                                </g>
+                                <defs>
+                                    <clipPath id="akarIconsWhatsappFill0">
+                                        <path fill="#fff" d="M0 0h24v24H0z" />
+                                    </clipPath>
+                                </defs>
+                            </g>
+                        </svg></a>
+                    <a target="" class="footer__socials-discord" href="https://discord.com/"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+                            <title>Logo-discord SVG Icon</title>
+                            <path fill="currentColor"
+                                d="M25.7 7.1C23.9 6.3 22 5.7 20 5.3h-.1c-.2.4-.5 1-.7 1.5c-2.2-.3-4.3-.3-6.4 0c-.2-.5-.5-1-.7-1.5H12c-2 .3-3.9.9-5.7 1.8C2.7 12.5 1.7 17.8 2.2 23v.1c2.4 1.8 4.7 2.8 7 3.5h.1c.5-.7 1-1.5 1.4-2.3v-.1c-.8-.3-1.5-.6-2.2-1c-.1 0-.1-.1 0-.1c.1-.1.3-.2.4-.3H9c4.6 2.1 9.5 2.1 14.1 0h.1c.1.1.3.2.4.3c.1 0 0 .1 0 .1c-.7.4-1.4.8-2.2 1c0 0-.1.1 0 .1c.4.8.9 1.6 1.4 2.3h.1c2.3-.7 4.6-1.8 7-3.5V23c.6-6-1-11.2-4.2-15.9M11.4 19.9c-1.4 0-2.5-1.3-2.5-2.8s1.1-2.8 2.5-2.8s2.5 1.3 2.5 2.8c0 1.5-1.1 2.8-2.5 2.8m9.3 0c-1.4 0-2.5-1.3-2.5-2.8s1.1-2.8 2.5-2.8s2.5 1.3 2.5 2.8c0 1.5-1.1 2.8-2.5 2.8" />
+                        </svg></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

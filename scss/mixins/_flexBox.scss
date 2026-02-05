@@ -1,0 +1,9 @@
+
+
+@mixin flexBox ($jc,$ai,$fd,$gap){
+    display: flex;
+    flex-direction: $fd;
+    justify-content:$jc ;
+    align-items: $ai;
+    gap: $gap;
+}

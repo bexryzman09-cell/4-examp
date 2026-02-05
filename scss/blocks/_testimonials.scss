@@ -1,0 +1,83 @@
+.testimonials {
+font-family: "SN Pro", sans-serif;
+  scroll-behavior: smooth;
+}
+
+.testimonials__container {
+    max-width: 1240px;
+    width: 100%;
+    padding: 0 20px;
+    margin: 0 auto;
+
+}
+
+.testimonials__title {
+    font-style: Bold;
+    font-size: 48px;
+    color: #fff;
+    text-align: center;
+    padding-top: 150px;
+    padding-bottom: 30px;
+     font-family: "SN Pro", sans-serif;
+}
+
+.testimonials__card {
+    width: 910px;
+    height: 300px;
+    border-radius: 23px;
+    background: linear-gradient(150.75deg, rgba(4, 7, 29, 1) 17.302%, rgba(12, 14, 35, 1) 80.901%);
+   align-items: center;
+    justify-content: center;
+   margin-left: 160px;
+
+   transition: 0.7s;
+
+}
+.testimonials__card:hover{
+    transform: scale(1.05);
+}
+
+.testimonials__text {
+    color: rgba(255, 255, 255, 1);
+    font-style: Regular;
+    font-size: 20px;
+    padding-top: 50px;
+    padding-left: 50px;
+     font-family: "SN Pro", sans-serif;
+    width: 910px;
+
+}
+
+.testimonials__author {
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+    padding-top: 30px;
+}
+.testimonials__logos{
+    gap: 72px;
+    padding-top: 70px;
+    padding-left: 40px;
+}
+
+.testimonials__author-img {
+    margin-right: 25px;
+}
+
+.testimonials__author-name {
+    color: rgba(255, 255, 255, 1);
+    font-style: Semi Bold;
+    font-size: 18px;
+     font-family: "SN Pro", sans-serif;
+    margin: 0;
+}
+.testimonials__logo-link{
+    margin-right: 46px;
+}
+.testimonials__author-position {
+    color: rgba(193, 194, 211, 1);
+    font-style: Regular;
+    font-size: 14px;
+     font-family: "SN Pro", sans-serif;
+    margin: 0;
+}

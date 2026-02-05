@@ -1,0 +1,53 @@
+<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40.000000" height="40.000000" fill="none" customFrame="#000000">
+	<defs>
+		<g id="pixso_custom_effect_3">
+			<effect x="0.000000" y="0.000000" visibility="visible" fill="rgb(255,255,255)" fill-opacity="0.119999997" effectType="innerShadow" showShadowBehind="1" stdDeviation="8" radius="0.819999993" />
+		</g>
+		<filter id="filter_3" width="40.000000" height="40.000000" x="0.000000" y="0.000000" filterUnits="userSpaceOnUse" customEffect="url(#pixso_custom_effect_3)" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix" />
+			<feBlend result="shape" in="SourceGraphic" in2="BackgroundImageFix" mode="normal" />
+			<feColorMatrix result="hardAlpha" in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0 " />
+			<feOffset dx="-0.000000" dy="-0.000000" in="hardAlpha" />
+			<feMorphology radius="0.819999993" operator="erode" />
+			<feOffset dx="0.000000" dy="0.000000" />
+			<feGaussianBlur stdDeviation="2.66666675" />
+			<feComposite k2="-1" k3="1" in2="hardAlpha" operator="arithmetic" />
+			<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.12 0 " />
+			<feBlend result="effect_innerShadow_1" in2="shape" mode="normal" />
+		</filter>
+		<clipPath id="clipPath_10">
+			<rect width="40.000000" height="40.000000" x="0.000000" y="0.000000" rx="8.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<radialGradient id="paint_radial_3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-20,20,0,20,20)">
+			<stop stop-color="rgb(255,255,255)" offset="0" stop-opacity="0.0399999991" />
+			<stop stop-color="rgb(255,255,255)" offset="1" stop-opacity="0" />
+		</radialGradient>
+		<clipPath id="clipPath_11">
+			<rect width="24.000000" height="24.000000" x="8.000000" y="8.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_12">
+			<rect width="24.000000" height="24.000000" x="8.000000" y="8.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_13">
+			<rect width="24.000000" height="24.000000" x="8.000000" y="8.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="divsectionxqghtcontainer" width="40.000000" height="40.000000" x="0.000000" y="0.000000" />
+	<g filter="url(#filter_3)">
+		<g id="Link" clip-path="url(#clipPath_10)" customFrame="url(#clipPath_10)">
+			<rect id="Link" width="40.000000" height="40.000000" x="0.000000" y="0.000000" rx="8.000000" fill="rgb(5,4,31)" fill-opacity="0.0799999982" />
+			<rect id="after" width="39.000000" height="39.000000" x="0.500000" y="0.500000" rx="7.500000" stroke="rgb(255,255,255)" stroke-opacity="0.0799999982" stroke-width="1.000000" />
+			<rect id="divsectionohoxf" width="40.000000" height="40.000000" x="0.000000" y="0.000000" fill="url(#paint_radial_3)" />
+			<g id="eXPKWomkUZbgemmTUyusHeYsvg" clip-path="url(#clipPath_11)" customFrame="url(#clipPath_11)">
+				<rect id="eXPKWomkUZbgemmTUyusHeYsvg" width="24.000000" height="24.000000" x="8.000000" y="8.000000" />
+				<g id="eXPKWomkUZbgemmTUyusHeYsvg fill" clip-path="url(#clipPath_12)" customFrame="url(#clipPath_12)">
+					<rect id="eXPKWomkUZbgemmTUyusHeYsvg fill" width="24.000000" height="24.000000" x="8.000000" y="8.000000" />
+					<g id="eXPKWomkUZbgemmTUyusHeYsvg" clip-path="url(#clipPath_13)" customFrame="url(#clipPath_13)">
+						<rect id="eXPKWomkUZbgemmTUyusHeYsvg" width="24.000000" height="24.000000" x="8.000000" y="8.000000" />
+						<path id="Vector" d="M16.374 24.9596L16.927 25.2836C18.2101 26.0299 19.7208 26.2837 21.1773 25.9976C22.6337 25.7116 23.9363 24.9052 24.8417 23.7291C25.7472 22.553 26.1936 21.0876 26.0977 19.6064C26.0018 18.1252 25.3702 16.7296 24.3206 15.6801C23.2711 14.6305 21.8754 13.9988 20.3943 13.903C18.9131 13.8071 17.4477 14.2535 16.2716 15.159C15.0955 16.0644 14.2891 17.367 14.0031 18.8234C13.717 20.2799 13.9708 21.7906 14.717 23.0736L15.04 23.6266L14.54 25.4606L16.374 24.9606L16.374 24.9596ZM12.364 27.6396L13.397 23.8436C12.4637 22.2399 12.146 20.3513 12.5033 18.5304C12.8606 16.7096 13.8684 15.0811 15.3386 13.9489C16.8087 12.8168 18.6407 12.2585 20.4924 12.3782C22.3441 12.498 24.0889 13.2876 25.401 14.5997C26.713 15.9118 27.5027 17.6566 27.6224 19.5083C27.7422 21.36 27.1839 23.1919 26.0518 24.6621C24.9196 26.1323 23.2911 27.1401 21.4702 27.4974C19.6494 27.8547 17.7608 27.537 16.157 26.6036L12.364 27.6396ZM17.244 16.4156C17.3462 16.4081 17.4487 16.4071 17.551 16.4126L17.675 16.4246C17.796 16.4386 17.93 16.5126 17.975 16.6146C18.203 17.1316 18.425 17.6516 18.638 18.1736C18.686 18.2896 18.658 18.4386 18.568 18.5836C18.505 18.6816 18.438 18.7766 18.366 18.8676C18.28 18.9776 18.094 19.1816 18.094 19.1816C18.094 19.1816 18.019 19.2716 18.048 19.3836C18.058 19.4266 18.094 19.4886 18.126 19.5406L18.171 19.6136C18.366 19.9396 18.629 20.2706 18.95 20.5816C19.041 20.6706 19.13 20.7616 19.227 20.8466C19.5849 21.1621 19.9898 21.4199 20.427 21.6106L20.43 21.6116C20.495 21.6396 20.528 21.6556 20.623 21.6956C20.67 21.7156 20.719 21.7326 20.769 21.7456C20.8203 21.7586 20.8742 21.7561 20.924 21.7385C20.9738 21.7209 21.0173 21.6889 21.049 21.6466C21.602 20.9766 21.653 20.9336 21.657 20.9336L21.657 20.9346C21.6956 20.8989 21.7412 20.8717 21.7911 20.855C21.8409 20.8383 21.8937 20.8324 21.946 20.8376C21.9924 20.8397 22.0381 20.8498 22.081 20.8676C22.487 21.0536 23.151 21.3436 23.151 21.3436L23.595 21.5436C23.67 21.5786 23.738 21.6636 23.74 21.7456C23.743 21.7956 23.748 21.8786 23.73 22.0306C23.7081 22.223 23.66 22.4114 23.587 22.5906C23.5462 22.6753 23.4922 22.753 23.427 22.8206C23.3496 22.9016 23.265 22.9752 23.174 23.0406C23.1428 23.0643 23.1112 23.0873 23.079 23.1096C22.984 23.1696 22.886 23.2256 22.786 23.2776C22.5895 23.3821 22.3724 23.4422 22.15 23.4536C22.008 23.4606 21.867 23.4716 21.725 23.4636L21.291 23.3976C20.2051 23.1119 19.2008 22.5767 18.358 21.8346C18.185 21.6826 18.026 21.5196 17.862 21.3566C17.182 20.6806 16.669 19.9506 16.357 19.2616C16.1975 18.9235 16.1112 18.5555 16.104 18.1816C16.1013 17.7183 16.2529 17.2672 16.535 16.8996C16.591 16.8276 16.644 16.7526 16.735 16.6666C16.8008 16.598 16.8763 16.5394 16.959 16.4926C17.0475 16.4481 17.1441 16.4219 17.243 16.4156L17.244 16.4156Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

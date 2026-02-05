@@ -1,0 +1,51 @@
+<svg viewBox="0 0 50.5267 50.5266" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="50.526672" height="50.526611" fill="none" customFrame="#000000">
+	<defs>
+		<linearGradient id="paint_linear_43" x1="10.6520805" x2="38.4444046" y1="0.526615143" y2="49.6213684" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(4,7,29)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(12,14,35)" offset="1" stop-opacity="1" />
+		</linearGradient>
+		<linearGradient id="paint_linear_44" x1="25.0740547" x2="25.0740547" y1="0.526611328" y2="49.6213722" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(101.652,104.522,156.188)" offset="0" stop-opacity="0.430000007" />
+			<stop stop-color="rgb(54,55,73)" offset="1" stop-opacity="0.49000001" />
+		</linearGradient>
+		<clipPath id="clipPath_21">
+			<rect width="24.000000" height="24.000000" x="13.526672" y="13.526611" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="tech" width="50.000000" height="50.000000" x="0.526672" y="0.526611" />
+	<circle id="circle" cx="25.0740528" cy="25.0739918" r="24.5473804" fill="url(#paint_linear_43)" />
+	<circle id="circle" cx="25.0740528" cy="25.0739918" r="24.8107071" stroke="url(#paint_linear_44)" stroke-width="0.526653" />
+	<g id="Threejs-logo 2" clip-path="url(#clipPath_21)" customFrame="url(#clipPath_21)">
+		<rect id="Threejs-logo 2" width="24.000000" height="24.000000" x="13.526672" y="13.526611" fill="rgb(255,255,255)" fill-opacity="0" />
+		<path id="Vector" d="M19.9654 36.8403L14.2767 14.2166L36.7767 20.5353" fill="rgb(255,255,255)" fill-rule="nonzero" />
+		<g id="Group">
+			<path id="Vector" d="M22.7442 27.1167L24.1655 32.7754" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M28.358 28.7067L22.7442 27.1167" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M24.1655 32.7755L28.358 28.7068" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M24.1654 32.7753L18.5517 31.1853" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M18.5517 31.1853L19.9729 36.8478L24.1654 32.7753" fill-rule="nonzero" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M18.5517 31.1854L22.7442 27.1167" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M22.7442 27.1167L26.9405 23.0442" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M26.9404 23.0441L31.1329 18.9753" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M25.5192 17.3855L26.9405 23.0442" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M26.9404 23.044L21.3229 21.4578" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M21.3229 21.4578L22.7442 27.1165" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M22.7442 27.1166L17.1304 25.5266" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M17.1304 25.5266L18.5517 31.1854" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M15.7092 19.8679L17.1304 25.5267" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M21.3229 21.4579L15.7092 19.8679" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M17.1304 25.5265L21.3229 21.4578" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M21.3229 21.4542L25.5192 17.3855" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M25.5192 17.3854L19.9017 15.7954" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M19.9017 15.7954L21.3229 21.4542" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M15.7092 19.8678L14.2879 14.2053L19.9017 15.7953" fill-rule="nonzero" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M15.7092 19.8679L19.9017 15.7954" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M32.5542 24.6341L36.7467 20.5653L31.1329 18.9753" fill-rule="nonzero" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M31.1329 18.9753L32.5542 24.6341" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M32.5542 24.6342L26.9404 23.0442" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M26.9404 23.0442L28.3579 28.7067" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M28.358 28.7065L32.5542 24.634" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+			<path id="Vector" d="M31.133 18.9755L25.5192 17.3855" stroke="rgb(0,0,0)" stroke-width="0.480000" />
+		</g>
+	</g>
+</svg>
