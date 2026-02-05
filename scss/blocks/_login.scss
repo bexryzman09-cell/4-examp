@@ -157,17 +157,35 @@ body {
   }
 }
 
-/* ===== LIGHT THEME ===== */
-.theme-toggle:checked~.contact {
-  .contact__card {
-    background: rgba(0, 0, 0, 0.05);
-    border-color: rgba(0, 0, 0, 0.1);
-  }
+.confetti__text {
+  font-family: "SN Pro",
+    sans-serif;
+  color: rgb(222, 16, 16);
+  font-size: 30px;
 
-  .field {
-    background: rgba(0, 0, 0, 0.06);
-  }
 }
+
+
+/* POPOVER */
+.contact__popover {
+  font-family: "SN Pro", sans-serif;
+  border: none;
+  position: absolute;
+  position: fixed ;
+  top: 0%; 
+  right: 40%;
+  left: 40%;
+  
+  margin: 0;
+  border: none;
+  background-color: transparent;
+}
+
+
+
+
+
+
 
 
 
